@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+  padding: 20px;
+  color: #333;
+}
+
+/* Center container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Dropdown styling */
+#categories {
+  display: block;
+  margin: 0 auto 30px auto;
+  padding: 10px 15px;
+  font-size: 16px;
+  border: 2px solid #007bff;
+  border-radius: 8px;
+  background-color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#categories:hover {
+  border-color: #0056b3;
+}
+
+/* Product grid layout */
+.product-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* Individual card */
+.cards {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-align: center;
+}
+
+.cards:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 16px rgba(0,0,0,0.2);
+}
+
+/* Product image */
+.cards img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* Title */
+.cards h3 {
+  font-size: 16px;
+  margin: 10px 0;
+  color: #222;
+  height: 40px;              /* limit height */
+  overflow: hidden;          /* hide extra text */
+  text-overflow: ellipsis;   /* show ... */
+}
+
+/* Category text */
+.cards h2 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #007bff;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+/* Description */
+.cards p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+  height: 60px;              /* limit description height */
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
